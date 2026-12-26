@@ -57,7 +57,7 @@ export async function onUpdate(data, botApi, Reactions, RestrictedChats, botUser
                 '{}',
                 'donate',
                 'XTR',
-                [{ label: 'Pay ⭐️5', amount: 5 }],
+                [{ label: 'Pay ⭐️10', amount: 10 }],
             )
         } else {
             // Calculate the threshold: higher RandomLevel, lower threshold
